@@ -1,8 +1,9 @@
-[gd_scene load_steps=73 format=3 uid="uid://i5j0jn1rs2ea"]
+[gd_scene load_steps=84 format=3 uid="uid://i5j0jn1rs2ea"]
 
 [ext_resource type="Texture2D" uid="uid://clu0ilav7qpb" path="res://assets/player/idle/Chara - BlueIdle00000.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://cn0bnph70xdwy" path="res://scripts/player.gd" id="1_i4ail"]
 [ext_resource type="Texture2D" uid="uid://ciytr0jhl05wa" path="res://assets/player/idle/Chara - BlueIdle00001.png" id="2_60mlk"]
+[ext_resource type="Texture2D" uid="uid://dlsj0jg2cuq6b" path="res://assets/slash/Slash_color3_frame1.png" id="3_770dr"]
 [ext_resource type="Texture2D" uid="uid://bmtvoriybkgkr" path="res://assets/player/idle/Chara - BlueIdle00002.png" id="3_i4ail"]
 [ext_resource type="Texture2D" uid="uid://2qyiud5dcpkj" path="res://assets/player/idle/Chara - BlueIdle00003.png" id="4_a38lo"]
 [ext_resource type="Texture2D" uid="uid://u8bvrdb4dl87" path="res://assets/player/idle/Chara - BlueIdle00004.png" id="5_4ni07"]
@@ -65,6 +66,14 @@
 [ext_resource type="Texture2D" uid="uid://bwa362cgvhykf" path="res://assets/player/dash/BlueWizardDash_00013.png" id="63_qk6i7"]
 [ext_resource type="Texture2D" uid="uid://t74s3vp0dfe8" path="res://assets/player/dash/BlueWizardDash_00014.png" id="64_6c3st"]
 [ext_resource type="Texture2D" uid="uid://df33x4uqobxxq" path="res://assets/player/dash/BlueWizardDash_00015.png" id="65_1da1t"]
+[ext_resource type="Texture2D" uid="uid://cmv3n3wi1ces7" path="res://assets/slash/Slash_color3_frame2.png" id="67_8f1cb"]
+[ext_resource type="Texture2D" uid="uid://cybjeuq7ked1g" path="res://assets/slash/Slash_color3_frame3.png" id="68_vdulj"]
+[ext_resource type="Texture2D" uid="uid://x44s7us6fna5" path="res://assets/slash/Slash_color3_frame4.png" id="69_vau08"]
+[ext_resource type="Texture2D" uid="uid://cv02q5yvopbdv" path="res://assets/slash/Slash_color3_frame5.png" id="70_qjsmb"]
+[ext_resource type="Texture2D" uid="uid://dwdsgy4nyw4g0" path="res://assets/slash/Slash_color3_frame6.png" id="71_mwp2n"]
+[ext_resource type="Texture2D" uid="uid://dvcw5g72ws82t" path="res://assets/slash/Slash_color3_frame7.png" id="72_0yhus"]
+[ext_resource type="Texture2D" uid="uid://c5m6wr5xaegvh" path="res://assets/slash/Slash_color3_frame8.png" id="73_jlll7"]
+[ext_resource type="Texture2D" uid="uid://dn86yyqs1gql7" path="res://assets/slash/Slash_color3_frame9.png" id="74_qk6i7"]
 
 [sub_resource type="Animation" id="Animation_g2els"]
 length = 0.001
@@ -79,6 +88,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [ExtResource("1_3vyb7")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SlashSprite:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("3_770dr")]
 }
 
 [sub_resource type="Animation" id="Animation_u8vuu"]
@@ -151,12 +172,48 @@ tracks/0/keys = {
 "values": [ExtResource("50_tk41t"), ExtResource("51_fuw3a"), ExtResource("52_8txt3"), ExtResource("53_2w11d"), ExtResource("54_770dr"), ExtResource("55_8f1cb"), ExtResource("56_vdulj"), ExtResource("57_vau08"), ExtResource("58_qsb7e"), ExtResource("59_qjsmb"), ExtResource("60_mwp2n"), ExtResource("61_0yhus"), ExtResource("62_jlll7"), ExtResource("63_qk6i7"), ExtResource("64_6c3st"), ExtResource("65_1da1t")]
 }
 
+[sub_resource type="Animation" id="Animation_tk41t"]
+resource_name = "slash1"
+length = 0.6
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SlashSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("3_770dr"), ExtResource("67_8f1cb"), ExtResource("68_vdulj"), ExtResource("69_vau08")]
+}
+
+[sub_resource type="Animation" id="Animation_6c3st"]
+resource_name = "slash2"
+length = 0.8
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SlashSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("70_qjsmb"), ExtResource("71_mwp2n"), ExtResource("72_0yhus"), ExtResource("73_jlll7"), ExtResource("74_qk6i7")]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_3vyb7"]
 _data = {
 &"RESET": SubResource("Animation_g2els"),
 &"dash": SubResource("Animation_p21yu"),
 &"idle": SubResource("Animation_u8vuu"),
 &"jump": SubResource("Animation_2dvfe"),
+&"slash1": SubResource("Animation_tk41t"),
+&"slash2": SubResource("Animation_6c3st"),
 &"walk": SubResource("Animation_au7lq")
 }
 
@@ -165,6 +222,7 @@ radius = 18.0
 height = 88.0
 
 [node name="player" type="CharacterBody2D"]
+position = Vector2(0, -7)
 script = ExtResource("1_i4ail")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
@@ -181,3 +239,12 @@ shape = SubResource("CapsuleShape2D_u2ulf")
 position = Vector2(6, -8)
 scale = Vector2(0.418945, 0.369141)
 texture = ExtResource("1_3vyb7")
+
+[node name="SlashSprite" type="Sprite2D" parent="."]
+position = Vector2(59, -15)
+texture = ExtResource("3_770dr")
+
+[node name="slashhitbox" type="Area2D" parent="SlashSprite"]
+position = Vector2(76, 71)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SlashSprite/slashhitbox"]
